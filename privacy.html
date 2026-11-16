@@ -15,21 +15,21 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Effective: November 12, 2026 · Applies to the Android app "PlayNook: Mini Games"
+  <p class="muted">Effective: November 16, 2026 · Applies to the Android app "PlayNook: Mini Games"
     (package learning_battle.com.vn), version 2.0.0 and later.</p>
 
   <p>PlayNook: Mini Games ("PlayNook", "the app") is developed and published on Google Play by
     <strong>Linh Nguyen</strong>, an individual developer ("we", "us"). Linh Nguyen is the
     data controller for the app. This page explains what the app collects,
     why, and how you can delete it. In short: you can play without an account, and then nothing
-    about you leaves your phone, only anonymous play counts. If you sign in, we store only what
+    about you leaves your phone, only anonymous play counts (and feedback, if you choose to send it). If you sign in, we store only what
     the leaderboards need.</p>
 
   <h2>1. Playing as a guest</h2>
   <p>Without signing in, the app keeps your settings (sound, vibration, screen shake) and your best
     scores <strong>only on your device</strong>. Nothing about you is sent to our servers; only an
-    anonymous crash report is sent if the app crashes (see section 4), and anonymous play counts
-    (see below).</p>
+    anonymous crash report is sent if the app crashes (see section 4), anonymous play counts
+    (see below), and feedback if you choose to send it (section 1b).</p>
 
   <h2>1a. Play counts (everyone)</h2>
   <p>To show how many players and plays each game has, and to sort games by "Most played", the app
@@ -37,6 +37,19 @@
     game, that the device has played it. This is sent with <strong>no account, device ID or any
     other identifier</strong>, so it cannot be linked to you or to your device. We store only the
     totals per game (and per hour), never who played.</p>
+
+  <h2>1b. Sending feedback (optional, everyone)</h2>
+  <p>If you use <strong>Settings → Send feedback</strong>, the app sends the <strong>text you wrote</strong>
+    and the type you chose (bug, idea or other), plus the <strong>app version, Android version and
+    phone model</strong>, so we can reproduce problems. If you are signed in, the message also carries
+    your <strong>account ID</strong>, and your <strong>display name and tag</strong> are added when it is
+    delivered. If you are a guest, we keep a <strong>one-way hash of your IP address</strong> (not the
+    address itself) only to limit spam. Please do not write personal information in your message.
+    We cannot reply to feedback.</p>
+  <p>Feedback is stored on our server and posted to a <strong>private Discord channel</strong> that only
+    the developer can read. The server copy is deleted automatically after <strong>90 days</strong>.
+    If you later delete your account, your feedback text stays until then but is no longer linked to
+    you; to have a message removed sooner, including from Discord, email us.</p>
 
   <h2>2. Signing in with Google (optional)</h2>
   <p>If you choose "Sign in with Google", Google shares with us your <strong>email address, name and
@@ -68,6 +81,8 @@
   <ul>
     <li><strong>Supabase</strong> (supabase.com) hosts our database and sign-in service.</li>
     <li><strong>Google</strong> provides "Sign in with Google".</li>
+    <li><strong>Discord</strong> (discord.com) receives the feedback messages you choose to send
+      (section 1b), in a private channel read only by the developer.</li>
     <li><strong>Sentry</strong> (sentry.io) receives crash reports, signed in or not. A report
       contains the error and where in the app it happened, the steps just before it (such as which
       screen was open and which button was tapped), the device model, Android version and app
@@ -81,7 +96,8 @@
 
   <h2>5. Deleting your data</h2>
   <p>Open the app → <strong>Profile</strong> → <strong>Delete account</strong>. Your account, display
-    name, scores and submission log are deleted from our servers immediately. Best scores saved on
+    name, scores and submission log are deleted from our servers immediately. Feedback you sent earlier is kept for up to 90 days but is no longer
+    linked to you (section 1b). Best scores saved on
     your device stay on your device. If you cannot use the app, see
     <a href="delete-account.html">Delete your account</a> to ask by email.</p>
   <p>Signing out (without deleting) removes the session and any unsent scores from the device.</p>
