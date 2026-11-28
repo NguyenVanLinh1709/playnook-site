@@ -15,21 +15,26 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Effective: November 16, 2026 · Applies to the Android app "PlayNook: Mini Games"
+  <p class="muted">Effective: November 28, 2026 · Applies to the Android app "PlayNook: Mini Games"
     (package learning_battle.com.vn), version 2.0.0 and later.</p>
 
   <p>PlayNook: Mini Games ("PlayNook", "the app") is developed and published on Google Play by
     <strong>Linh Nguyen</strong>, an individual developer ("we", "us"). Linh Nguyen is the
     data controller for the app. This page explains what the app collects,
-    why, and how you can delete it. In short: you can play without an account, and then nothing
-    about you leaves your phone, only anonymous play counts (and feedback, if you choose to send it). If you sign in, we store only what
-    the leaderboards need.</p>
+    why, and how you can delete it. In short: you can play without an account; your scores then reach
+    the leaderboards under the name "Unnamed", with a random ID that is not linked to you. If you sign in,
+    we store only what the leaderboards need.</p>
 
   <h2>1. Playing as a guest</h2>
-  <p>Without signing in, the app keeps your settings (sound, vibration, screen shake) and your best
-    scores <strong>only on your device</strong>. Nothing about you is sent to our servers; only an
-    anonymous crash report is sent if the app crashes (see section 4), anonymous play counts
-    (see below), and feedback if you choose to send it (section 1b).</p>
+  <p>Without signing in, the app keeps your settings (sound, vibration, screen shake) on your device.
+    When you finish a round, the app sends <strong>your score, how long the round lasted, how many
+    rounds you played and the app version</strong> to our server under a <strong>random guest ID</strong>
+    that the app creates the first time (an anonymous account: no name, email, photo or device ID).
+    Your best score in each game is shown on the public leaderboard as <strong>"Unnamed"</strong>.
+    If you later sign in with Google, these scores move to your account and the guest ID is deleted.
+    Otherwise nothing else about you is sent; only an anonymous crash report if the app crashes
+    (see section 4), anonymous play counts (see below), and feedback if you choose to send it
+    (section 1b). To have a guest score removed, email us.</p>
 
   <h2>1a. Play counts (everyone)</h2>
   <p>To show how many players and plays each game has, and to sort games by "Most played", the app
@@ -43,7 +48,8 @@
     and the type you chose (bug, idea or other), plus the <strong>app version, Android version and
     phone model</strong>, so we can reproduce problems. If you are signed in, the message also carries
     your <strong>account ID</strong>, and your <strong>display name and tag</strong> are added when it is
-    delivered. If you are a guest, we keep a <strong>one-way hash of your IP address</strong> (not the
+    delivered (for a guest whose scores reached the server: the guest ID, shown as "Unnamed").
+    Otherwise we keep a <strong>one-way hash of your IP address</strong> (not the
     address itself) only to limit spam. Please do not write personal information in your message.
     We cannot reply to feedback.</p>
   <p>Feedback is stored on our server and posted to a <strong>private Discord channel</strong> that only
