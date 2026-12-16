@@ -15,7 +15,7 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Effective: November 28, 2026 · Applies to the Android app "PlayNook: Mini Games"
+  <p class="muted">Effective: December 16, 2026 · Applies to the Android app "PlayNook: Mini Games"
     (package learning_battle.com.vn), version 2.0.0 and later.</p>
 
   <p>PlayNook: Mini Games ("PlayNook", "the app") is developed and published on Google Play by
@@ -70,21 +70,24 @@
   </ul>
 
   <h2>2a. Your own avatar (optional, signed in)</h2>
-  <p>In <strong>Profile → Avatar</strong> you can pick a photo from your phone. The app turns it into a
-    small <strong>24×24 pixel picture</strong> (16 colours) on your phone, and only that pixel picture is
-    sent to our server; the photo itself never leaves your phone. The pixel picture is public: it is
-    shown next to your name on leaderboards until you remove it or delete your account.</p>
+  <p>In <strong>Profile → Avatar</strong> you can pick a photo from your phone. The app crops it square
+    and scales it down to <strong>256×256 pixels</strong> on your phone, then uploads that copy to our
+    server (Supabase Storage); the original photo stays on your phone. The avatar is public: it is
+    shown next to your name on leaderboards until you remove it or delete your account. When you
+    change or remove your avatar, the app deletes the old copy. Avatars made with older versions of
+    the app are a small 24×24 pixel picture instead of a photo.</p>
   <p>Other signed-in players can report an avatar as offensive. A report stores who reported, whose
-    avatar it was and a copy of the pixel picture, so we can review it; reports are deleted
-    automatically after <strong>90 days</strong>. An avatar reported by several players is removed,
-    and we may stop an account from setting avatars after abuse.</p>
+    avatar it was and a reference to the picture, so we can review it; reports are deleted
+    automatically after <strong>90 days</strong>. An avatar reported by several players is removed
+    from your profile (the file is kept for review until you delete your account), and we may stop
+    an account from setting avatars after abuse.</p>
 
   <h2>3. What we store when you are signed in</h2>
   <ul>
     <li>Your <strong>display name</strong> and a random <strong>4-digit tag</strong> (public on
       leaderboards).</li>
-    <li>Your <strong>pixel avatar</strong>, if you set one (public on leaderboards, section 2a), and
-      avatar reports you send.</li>
+    <li>Your <strong>avatar photo</strong> (or older pixel avatar), if you set one (public on
+      leaderboards, section 2a), and avatar reports you send.</li>
     <li>For each game: your <strong>best score</strong>, the duration of that round, the date it was
       achieved and how many rounds you played (the best score and rank are public).</li>
     <li>A <strong>log of score submissions</strong> (score, round duration, app version, time, and
