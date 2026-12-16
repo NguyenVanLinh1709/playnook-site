@@ -42,6 +42,10 @@
     game, that the device has played it. This is sent with <strong>no account, device ID or any
     other identifier</strong>, so it cannot be linked to you or to your device. We store only the
     totals per game (and per hour), never who played.</p>
+  <p>In the same anonymous way, the app counts <strong>how many times it was opened</strong> and
+    <strong>how many times each game's Play button was tapped</strong>, and sends only those numbers
+    to a counter hosted on Cloudflare. We store only the totals per hour for all players together;
+    no account, device ID or IP address is kept.</p>
 
   <h2>1b. Sending feedback (optional, everyone)</h2>
   <p>If you use <strong>Settings → Send feedback</strong>, the app sends the <strong>text you wrote</strong>
@@ -103,6 +107,8 @@
   <ul>
     <li><strong>Supabase</strong> (supabase.com) hosts our database and sign-in service.</li>
     <li><strong>Google</strong> provides "Sign in with Google".</li>
+    <li><strong>Cloudflare</strong> (cloudflare.com) hosts the anonymous counter of app opens and
+      Play taps (section 1a).</li>
     <li><strong>Discord</strong> (discord.com) receives the feedback messages you choose to send
       (section 1b), in a private channel read only by the developer.</li>
     <li><strong>Sentry</strong> (sentry.io) receives crash reports, signed in or not. A report
@@ -114,7 +120,7 @@
   </ul>
   <p>We do not sell your data, do not share it for advertising, and the app contains
     <strong>no ads and no third-party analytics</strong> (the only usage numbers are the anonymous
-    play counts in section 1a). Data is sent over encrypted connections (HTTPS).</p>
+    play and open counts in section 1a). Data is sent over encrypted connections (HTTPS).</p>
 
   <h2>5. Deleting your data</h2>
   <p>Open the app → <strong>Profile</strong> → <strong>Delete account</strong>. Your account, display
