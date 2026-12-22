@@ -30,8 +30,9 @@
     When you finish a round, the app sends <strong>your score, how long the round lasted, how many
     rounds you played and the app version</strong> to our server under a <strong>random guest ID</strong>
     that the app creates the first time (an anonymous account: no name, email, photo or device ID).
-    Your best score in each game is shown on the public leaderboard as <strong>"Unnamed"</strong>.
-    If you later sign in with Google, these scores move to your account and the guest ID is deleted.
+    Your best score in each game is shown on the public leaderboard as <strong>"Unnamed"</strong>,
+    with your animal character if you made one (section 2a).
+    If you later sign in with Google, these scores (and the character) move to your account and the guest ID is deleted.
     Otherwise nothing else about you is sent; only an anonymous crash report if the app crashes
     (see section 4), anonymous play counts (see below), and feedback if you choose to send it
     (section 1b). To have a guest score removed, email us.</p>
@@ -69,18 +70,23 @@
     <li><strong>Google name:</strong> only used to suggest a display name the first time; you choose
       the name that is shown.</li>
     <li><strong>Profile photo:</strong> shown next to your name on leaderboards, unless you turn on
-      "Hide profile photo" (then a generated pixel avatar is shown instead) or choose your own
+      "Hide profile photo" (then a generated animal character is shown instead) or choose your own
       avatar (section 2a).</li>
   </ul>
 
-  <h2>2a. Your own avatar (optional, signed in)</h2>
-  <p>In <strong>Profile → Avatar</strong> you can pick a photo from your phone. The app crops it square
+  <h2>2a. Your own avatar (optional)</h2>
+  <p>Signed in, in <strong>Profile → Avatar</strong> you can pick a photo from your phone. The app crops it square
     and scales it down to <strong>256×256 pixels</strong> on your phone, then uploads that copy to our
     server (Supabase Storage); the original photo stays on your phone. The avatar is public: it is
     shown next to your name on leaderboards until you remove it or delete your account. When you
     change or remove your avatar, the app deletes the old copy. Avatars made with older versions of
     the app are a small 24×24 pixel picture instead of a photo.</p>
-  <p>Other signed-in players can report an avatar as offensive. A report stores who reported, whose
+  <p>Instead of a photo you can build an animal character in the app, also without signing in. Only
+    a short code naming the chosen animal, items and colours is stored on your device and on our
+    server (with your scores, also for guests); it is shown next to your name on leaderboards until
+    you change it or delete your account. You use one avatar at a time: a character replaces your
+    photo and a photo replaces your character.</p>
+  <p>Other signed-in players can report a photo avatar as offensive. A report stores who reported, whose
     avatar it was and a reference to the picture, so we can review it; reports are deleted
     automatically after <strong>90 days</strong>. An avatar reported by several players is removed
     from your profile (the file is kept for review until you delete your account), and we may stop
@@ -90,7 +96,7 @@
   <ul>
     <li>Your <strong>display name</strong> and a random <strong>4-digit tag</strong> (public on
       leaderboards).</li>
-    <li>Your <strong>avatar photo</strong> (or older pixel avatar), if you set one (public on
+    <li>Your <strong>avatar photo</strong> (or older pixel avatar) or character code, if you set one (public on
       leaderboards, section 2a), and avatar reports you send.</li>
     <li>For each game: your <strong>best score</strong>, the duration of that round, the date it was
       achieved and how many rounds you played (the best score and rank are public).</li>
